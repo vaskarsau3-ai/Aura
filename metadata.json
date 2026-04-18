@@ -1,0 +1,13 @@
+{
+  "name": "PDF Pro: The Ultimate PDF Solution",
+  "description": "A premium, all-in-one PDF application for creating, editing, converting, and scanning documents with AI-powered features and professional UI.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "PDF Creation",
+    "Smart Scanning",
+    "AI OCR",
+    "Security & Encryption"
+  ]
+}
